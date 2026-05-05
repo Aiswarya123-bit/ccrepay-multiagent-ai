@@ -1,11 +1,37 @@
+# Environment — NEVER commit API keys
 .env
+docker/.env
+*.env
+
+# Python
+venv/
 __pycache__/
 *.pyc
 *.pyo
-venv/
-.venv/
-*.pkl
+*.pyd
+.Python
+
+# ML Models (large files)
+ml/models/*.pkl
+ml/models/*.joblib
+
+# ChromaDB / Embeddings
 data/embeddings/
-*.egg-info/
+
+# Docker volumes
+pgdata/
+
+# Mac
 .DS_Store
+.AppleDouble
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Logs
+*.log
+
+# Test cache
 .pytest_cache/
+.coverage
