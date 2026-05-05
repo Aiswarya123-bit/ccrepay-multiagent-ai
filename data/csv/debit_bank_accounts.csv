@@ -1,0 +1,15 @@
+account_id,tenant_id,customer_id,bank_ref,bank_name,account_holder,available_balance,account_status,currency
+dba-0001,t-0001-0000-0000-0001,u-cust-0001,20-00-00/12345678,Barclays UK,Alice Johnson,2500.00,active,GBP
+dba-0002,t-0001-0000-0000-0001,u-cust-0001,30-91-56/87654321,HSBC UK,Alice Johnson,800.00,active,GBP
+dba-0003,t-0001-0000-0000-0001,u-cust-0002,30-91-56/11223344,HSBC UK,Bob Smith,150.00,active,GBP
+dba-0004,t-0001-0000-0000-0001,u-cust-0003,40-22-11/55667788,Lloyds Bank,Carol Davies,12000.00,active,GBP
+dba-0005,t-0001-0000-0000-0001,u-cust-0003,60-15-20/99887766,Monzo,Carol Davies,3200.00,active,GBP
+dba-0006,t-0001-0000-0000-0001,u-cust-0004,77-88-99/12341234,NatWest,David Lee,1500.00,active,GBP
+dba-0007,t-0001-0000-0000-0001,u-cust-0005,20-00-00/43214321,Barclays UK,Emma Wilson,4800.00,active,GBP
+dba-0008,t-0001-0000-0000-0001,u-cust-0006,77-88-99/56785678,NatWest,Frank Turner,200.00,active,GBP
+dba-0009,t-0001-0000-0000-0001,u-cust-0007,40-22-11/90129012,Lloyds Bank,Grace Chen,22000.00,active,GBP
+dba-0010,t-0001-0000-0000-0001,u-cust-0008,60-15-20/34563456,Monzo,Henry Patel,85.00,active,GBP
+dba-0011,t-0001-0000-0000-0001,u-cust-0009,30-91-56/78907890,HSBC UK,Isabel Rodrigues,3300.00,active,GBP
+dba-0012,t-0001-0000-0000-0001,u-cust-0010,20-00-00/23452345,Barclays UK,James Okafor,750.00,active,GBP
+dba-0013,t-0001-0000-0000-0001,u-cust-0011,77-88-99/67896789,NatWest,Karen Ashworth,8500.00,active,GBP
+dba-0014,t-0001-0000-0000-0001,u-cust-0012,40-22-11/01230123,Lloyds Bank,Liam Nguyen,0.00,suspended,GBP

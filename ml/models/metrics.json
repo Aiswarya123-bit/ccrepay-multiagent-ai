@@ -1,0 +1,1 @@
+{"auc": 1.0, "features": ["amount_requested", "avg_repayment_30d", "amount_vs_avg_ratio", "attempts_last_1h", "attempts_last_24h", "days_since_last_repayment", "is_new_device", "is_new_debit_account", "hour_of_day", "is_weekend", "card_utilisation_pct"]}

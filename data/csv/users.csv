@@ -1,0 +1,16 @@
+user_id,tenant_id,email,password,role,full_name,is_active
+u-cust-0001,t-0001-0000-0000-0001,alice@example.com,password123,customer,Alice Johnson,true
+u-cust-0002,t-0001-0000-0000-0001,bob@example.com,password123,customer,Bob Smith,true
+u-cust-0003,t-0001-0000-0000-0001,carol@example.com,password123,customer,Carol Davies,true
+u-cust-0004,t-0001-0000-0000-0001,david@example.com,password123,customer,David Lee,true
+u-cust-0005,t-0001-0000-0000-0001,emma@example.com,password123,customer,Emma Wilson,true
+u-cust-0006,t-0001-0000-0000-0001,frank@example.com,password123,customer,Frank Turner,true
+u-cust-0007,t-0001-0000-0000-0001,grace@example.com,password123,customer,Grace Chen,true
+u-cust-0008,t-0001-0000-0000-0001,henry@example.com,password123,customer,Henry Patel,true
+u-cust-0009,t-0001-0000-0000-0001,isabel@example.com,password123,customer,Isabel Rodrigues,true
+u-cust-0010,t-0001-0000-0000-0001,james@example.com,password123,customer,James Okafor,true
+u-cust-0011,t-0001-0000-0000-0001,karen@example.com,password123,customer,Karen Ashworth,true
+u-cust-0012,t-0001-0000-0000-0001,liam@example.com,password123,customer,Liam Nguyen,true
+u-emp-0001,t-0001-0000-0000-0001,emp.sarah@mockbank.com,password123,employee,Sarah Evans,true
+u-emp-0002,t-0001-0000-0000-0001,emp.james@mockbank.com,password123,fraud_analyst,James Wright,true
+u-emp-0003,t-0001-0000-0000-0001,policy@mockbank.com,password123,policy_admin,Policy Manager,true
